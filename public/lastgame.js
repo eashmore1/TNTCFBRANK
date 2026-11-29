@@ -8,9 +8,8 @@
    from the latest batch of final scores, or { bye: true } for any
    team that didn't appear in the batch (assumed to be on a bye).
 
-   A few Nov 28 games were still in progress when this batch was
-   entered (Auburn@Alabama, Washington@Oregon, Pittsburgh@California,
-   Arizona State@Arizona, Nevada@UNLV, Baylor@Houston,
+   A few Nov 28 games were still unresolved as of the last update
+   (Arizona State@Arizona, Nevada@UNLV, Baylor@Houston,
    Texas State@Utah State, Oregon State@Fresno State) and Hawai'i's
    game hadn't kicked off yet, so those teams keep their prior result
    here until a final score comes in.
@@ -19,14 +18,14 @@
 const LAST_GAME = {
   'air-force': { opp: 'New Mexico', result: 'L', score: '19-42' },
   akron: { opp: 'Buffalo', result: 'L', score: '9-17' },
-  alabama: { opp: 'Chattanooga', result: 'W', score: '47-0' },
+  alabama: { opp: 'Auburn', result: 'L', score: '23-30' },
   'app-state': { opp: 'South Alabama', result: 'L', score: '13-20' },
   arizona: { opp: 'Kansas State', result: 'W', score: '35-28' },
   'arizona-state': { opp: 'Oklahoma State', result: 'L', score: '27-30' },
   arkansas: { opp: 'LSU', result: 'L', score: '10-25' },
   'arkansas-state': { opp: 'Troy', result: 'W', score: '21-7' },
   army: { opp: 'Rice', result: 'W', score: '35-17' },
-  auburn: { opp: 'Samford', result: 'W', score: '59-17' },
+  auburn: { opp: 'Alabama', result: 'W', score: '30-23' },
   'ball-state': { opp: 'Central Michigan', result: 'L', score: '10-17' },
   baylor: { opp: 'Texas Tech', result: 'L', score: '10-20' },
   'boise-state': { opp: 'Colorado State', result: 'W', score: '49-28' },
@@ -34,7 +33,7 @@ const LAST_GAME = {
   'bowling-green': { opp: 'UMass', result: 'L', score: '13-16' },
   buffalo: { opp: 'Akron', result: 'W', score: '17-9' },
   byu: { opp: 'Cincinnati', result: 'W', score: '42-10' },
-  california: { opp: 'Stanford', result: 'L', score: '28-44' },
+  california: { opp: 'Pittsburgh', result: 'W', score: '41-17' },
   'central-michigan': { opp: 'Ball State', result: 'W', score: '17-10' },
   charlotte: { opp: 'Navy', result: 'L', score: '26-28' },
   cincinnati: { opp: 'BYU', result: 'L', score: '10-42' },
@@ -103,10 +102,10 @@ const LAST_GAME = {
   'oklahoma-state': { opp: 'Kansas', result: 'W', score: '49-47' },
   'old-dominion': { opp: 'Southern Miss', result: 'L', score: '10-27' },
   'ole-miss': { opp: 'Mississippi State', result: 'W', score: '41-17' },
-  oregon: { opp: 'Michigan State', result: 'W', score: '45-7' },
+  oregon: { opp: 'Washington', result: 'L', score: '27-33' },
   'oregon-state': { opp: 'Utah State', result: 'W', score: '31-24' },
   'penn-state': { opp: 'Maryland', result: 'W', score: '27-26' },
-  pittsburgh: { opp: 'Louisville', result: 'L', score: '10-42' },
+  pittsburgh: { opp: 'California', result: 'L', score: '17-41' },
   purdue: { opp: 'Indiana', result: 'L', score: '14-41' },
   rice: { opp: 'Army', result: 'L', score: '17-35' },
   rutgers: { opp: 'Michigan State', result: 'L', score: '21-25' },
@@ -147,7 +146,7 @@ const LAST_GAME = {
   virginia: { opp: 'Virginia Tech', result: 'W', score: '37-13' },
   'virginia-tech': { opp: 'Virginia', result: 'L', score: '13-37' },
   'wake-forest': { opp: 'Duke', result: 'W', score: '31-7' },
-  washington: { opp: 'Indiana', result: 'W', score: '27-24' },
+  washington: { opp: 'Oregon', result: 'W', score: '33-27' },
   'washington-state': { opp: 'San Diego State', result: 'W', score: '20-14' },
   'west-virginia': { opp: 'Utah', result: 'L', score: '28-52' },
   'western-michigan': { opp: 'Miami (OH)', result: 'L', score: '24-28' },
